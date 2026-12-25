@@ -18,7 +18,7 @@
 */
 -->
 
-<manifest
+<manifest xmlns:tools="http://schemas.android.com/tools"
     xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.android.wallpaper.livepicker">
 
@@ -33,8 +33,8 @@
 
     <application
         android:label="@string/application_name"
-        android:icon="@mipmap/ic_launcher"
-        android:supportsRtl="true" >
+        android:icon="@mipmap/hiru_ic_launcher"
+        android:supportsRtl="true" tools:replace="android:icon">
 
         <activity android:name="LiveWallpaperActivity"
             android:label="@string/live_wallpaper_picker_label"
